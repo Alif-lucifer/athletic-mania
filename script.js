@@ -187,4 +187,30 @@ function showCart() {
   }
 }
 
+// ---------- Send Message (contact page) ----------
+
+function sendMessage() {
+  var name = document.getElementById("userName").value;
+  var email = document.getElementById("userEmail").value;
+  var message = document.getElementById("msg").value;
+  var formMessage = document.getElementById("formMessage");
+
+  // Check that the important boxes are filled
+  if (name == "" || email == "" || message == "") {
+    formMessage.innerText = "Please fill in your name, email and message.";
+    formMessage.style.color = "red";
+    return;
+  }
+
+  // Show a thank-you message
+  formMessage.innerText = "Thank you, " + name + "! Your message has been sent.";
+  formMessage.style.color = "green";
+
+  // Empty the form after sending
+  document.getElementById("userName").value = "";
+  document.getElementById("userEmail").value = "";
+  document.getElementById("product").value = "";
+  document.getElementById("subject").value = "";
+  document.getElementById("msg").value = "";
+}
 
