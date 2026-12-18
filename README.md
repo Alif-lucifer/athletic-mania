@@ -2,7 +2,8 @@
 
 Athletic Mania is a website for an online sports shop. It sells football, cricket, basketball, badminton and fitness items, plus football team jerseys. Users can add products to a shopping cart, and the cart works out the total price with a 10% discount.
 
-**Live site:** [athletic-mania.vercel.app](https://athletic-mania.vercel.app/)
+**Live site:** [athletic-mania-ct3m.vercel.app](https://athletic-mania-ct3m.vercel.app/)
+
 
 ## Pages
 
